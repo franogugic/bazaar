@@ -1,7 +1,9 @@
 # Bazaar
 
-Bazaar is a marketplace with a wallet. It is the main project of a study of
-*Designing Data-Intensive Applications* (2nd edition).
+Bazaar is a marketplace I'm building to practice system design while reading
+*Designing Data-Intensive Applications* (2nd edition). It is at an early stage.
+
+**Tech stack:** ASP.NET Core (.NET), PostgreSQL, Docker
 
 ## Current state
 
@@ -12,8 +14,8 @@ This is milestone M2.1, a minimal vertical slice on one PostgreSQL node:
 - follow a seller
 - a home feed of followed sellers' new listings, computed at read time
 
-We kept this version minimal on purpose. For example, there is no unfollow
-yet.
+This version is minimal on purpose. For example, there is no unfollow yet.
+The planned next steps include checkout with an internal wallet.
 
 ## Run
 
